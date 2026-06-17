@@ -1,1 +1,273 @@
-<p> Hello 👋 🤗 </p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj Swain - Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px 40px;
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 60px;
+            border: 4px solid white;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            margin-bottom: 5px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .bio {
+            line-height: 1.6;
+            color: #333;
+            font-size: 1.05em;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #f0f0f0;
+            color: #667eea;
+            padding: 10px 15px;
+            border-radius: 25px;
+            text-align: center;
+            font-weight: 500;
+            border: 2px solid #667eea;
+        }
+
+        .skill-tag:hover {
+            background: #667eea;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .contact-item {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .contact-item strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .contact-item a {
+            color: #764ba2;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: #764ba2;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer {
+            background: #f9f9f9;
+            padding: 20px 40px;
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 20px 30px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+
+            .social-links {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="profile-pic">👨‍💻</div>
+            <h1>Manoj Swain</h1>
+            <p>Web Developer & Tech Enthusiast</p>
+            <p style="font-size: 0.95em; opacity: 0.9;">Passionate about creating amazing web experiences</p>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content">
+            <!-- About Section -->
+            <div class="section">
+                <h2>👋 About Me</h2>
+                <p class="bio">
+                    Hello! I'm Manoj Swain, a dedicated web developer with a passion for building elegant, 
+                    functional, and user-friendly web applications. I love turning ideas into reality through 
+                    clean code and modern technologies. Always eager to learn and collaborate on exciting projects!
+                </p>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="section">
+                <h2>🛠️ Skills</h2>
+                <div class="skills">
+                    <div class="skill-tag">HTML5</div>
+                    <div class="skill-tag">CSS3</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">Responsive Design</div>
+                    <div class="skill-tag">Web Development</div>
+                    <div class="skill-tag">Git/GitHub</div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="section">
+                <h2>📞 Get In Touch</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <a href="mailto:contact@example.com">contact@example.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Location</strong>
+                        <p>India</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/manojswain24314-gif" target="_blank">manojswain24314-gif</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Phone</strong>
+                        <p>+91-XXXXX-XXXXX</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Links -->
+            <div style="text-align: center; margin-top: 30px;">
+                <h2 style="color: #667eea; margin-bottom: 20px;">Connect With Me</h2>
+                <div class="social-links">
+                    <a href="https://github.com/manojswain24314-gif" class="social-link" title="GitHub">G</a>
+                    <a href="mailto:contact@example.com" class="social-link" title="Email">✉</a>
+                    <a href="#" class="social-link" title="LinkedIn">In</a>
+                    <a href="#" class="social-link" title="Twitter">𝕏</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2026 Manoj Swain. All rights reserved. | Created with ❤️</p>
+        </div>
+    </div>
+</body>
+</html>
